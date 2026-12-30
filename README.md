@@ -1,5 +1,7 @@
 # Cervical Cancer Risk Factors: A Machine Learning Demo
 
+**Live demo:** [cervcan-risk-demo.streamlit.app](https://cervcan-risk-demo.streamlit.app)
+
 A Streamlit web app and training pipeline that predicts biopsy outcomes from self-reported
 risk factors, built as part of an Inspirit AI project.
 
